@@ -18,7 +18,7 @@
 | Secant Squared | $\int\sec^2(x)dx$ | $\tan(x) + C$ |
 | Secant Tangent |$\int\sec(x)\tan(x)dx$| $sec(x) + C$ |
 |Inverse Sine|$\int\frac{1}{\sqrt{1-x^2}}$ | \sin^{-1}(x) + C
-| Inverse Tangent|$\int\frac{1}{x^2+1}$| $\tan^{-1}(x) + C$ |
+| Inverse Tangent|$\int\frac{1}{x^2+1}$| $ \tan^{-1}(x) + C$ |
 |Hyperbolic Sine| $\int\sinh(x)dx$ | $cosh(x) + C$ |
 |Cosecant|$\int\csc^2(x)dx$|$-\cot(x)+C$|
 |Cosecant Cotangent|$\int\csc(x)\cot(x)dx$|$-csc(x)+C$|
