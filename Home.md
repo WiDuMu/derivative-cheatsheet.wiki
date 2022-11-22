@@ -18,7 +18,7 @@
 
 | Function   | Derivative    | Notes |
 | :---: | :---: | :---: |
-| $\frac{d}{dx}c$ | $c$   | Constant |
+| $\frac{d}{dx}c$ | $0$   | Constant |
 | $\frac{d}{dx}ax$ | $a$   | Linear |
 | $\frac{d}{dx}x^2$ | $2x$ | Square |
 | $\frac{d}{dx}\sqrt{x}$ | $\frac{1}{2\sqrt{x}}$ | Sqaure root |
