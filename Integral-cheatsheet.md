@@ -6,7 +6,7 @@
 |Constant Multiplication|$\int cf(x)dx$ | $c\int f(x)dx$|
 | Constant | $\int kdx$| $kx + C$ |
 | Polynomial |$\int x^n $| $\frac{x^{x+1}}{n+1}$|
-|Addition| $\int[f(x) + g(x)]dx $ | $\int f(x)dx + \int g(x)dx$ |
+|Addition| $\int[f(x) + g(x)]dx $ | $\int f(x)dx + \int g(x)dx +C$ |
 |Inverse| $\int \frac{1}{x}$ | $\ln(\|x\|)+C$ |
 |Exponent| $\int b^x$ | $\frac{b^x}{\ln b}+C$|
 | Natural Exponent | $\int e^xdx$ | $e^x + C$ |
