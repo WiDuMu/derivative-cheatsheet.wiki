@@ -1,6 +1,6 @@
 # Derivative Cheatsheet
 
-## Rules
+## Derivative Rules
 
 | Rule | Function | Derivative |
 | :---: | :---: | :---: |
